@@ -161,8 +161,8 @@
 
             <footer class="admin-footer-bar py-3 px-3 px-lg-4 small">
                 <div class="d-flex flex-column flex-sm-row justify-content-between gap-2">
-                    <span>&copy; 2026 Medika Hospital &middot; Abdul Rafi Hidayatullah (251011701123)</span>
-                    <span>Prodi Sistem Informasi S-1 &middot; Universitas Pamulang</span>
+                    <span>&copy; 2026 Medika Hospital &middot; </span>
+                    
                 </div>
             </footer>
         </div>

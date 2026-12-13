@@ -144,26 +144,8 @@
         <!-- Bagian Tentang -->
         <section id="tentang" class="pt-2">
             <div class="mr-panel mr-accent-green p-4">
-                <div class="row align-items-center g-4">
-                    <div class="col-md-8">
-                        <div class="mr-kicker mb-2">Keterangan Akademik</div>
-                        <h2 class="h4 fw-bold text-white mb-2">Medika Hospital &middot; Rekam Medis Pasien</h2>
-                        <p class="text-white-50 small mb-0">
-                            Dibangun untuk Ujian Akhir Semester Mata Kuliah Rekayasa Web menggunakan Laravel 12,
-                            Bootstrap 5, MySQL, jQuery DataTables, dan DomPDF sesuai kategori digit terakhir NIM <strong class="text-white">3</strong>.
-                        </p>
-                    </div>
-                    <div class="col-md-4">
-                        <dl class="row small mb-0">
-                            <dt class="col-5 text-white-50">Mahasiswa</dt>
-                            <dd class="col-7 fw-semibold text-white mb-1">Abdul Rafi Hidayatullah</dd>
-                            <dt class="col-5 text-white-50">NIM</dt>
-                            <dd class="col-7 font-mono-code text-white mb-1">251011701123</dd>
-                            <dt class="col-5 text-white-50">Prodi</dt>
-                            <dd class="col-7 text-white mb-0">Sistem Informasi S-1</dd>
-                        </dl>
-                    </div>
-                </div>
+                <div class="mr-kicker mb-2">Keterangan Akademik</div>
+                <h2 class="h4 fw-bold text-white mb-0">Medika Hospital &middot; Rekam Medis Pasien</h2>
             </div>
         </section>
     </div>

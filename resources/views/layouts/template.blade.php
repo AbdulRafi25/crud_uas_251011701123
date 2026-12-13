@@ -53,24 +53,14 @@
                         <span class="mr-brand-dot"></span>
                         <span>Medika Hospital</span>
                     </div>
-                    <p class="small text-white-50 mb-0">
-                        Sistem Informasi Data Rekam Medis Pasien &mdash; UAS Rekayasa Web,
-                        Program Studi Sistem Informasi S-1, Fakultas Ilmu Komputer, Universitas Pamulang.
-                    </p>
+                   
                 </div>
-                <div class="col-lg-6">
-                    <div class="row g-2 small text-white-50">
-                        <div class="col-sm-6"><strong class="text-white">Mahasiswa:</strong> Abdul Rafi Hidayatullah</div>
-                        <div class="col-sm-6"><strong class="text-white">NIM:</strong> <span class="font-mono-code">251011701123</span></div>
-                        <div class="col-sm-6"><strong class="text-white">Tercatat:</strong> {{ \App\Models\RekamMedis::count() }} rekam medis</div>
-                        <div class="col-sm-6"><strong class="text-white">Stack:</strong> Laravel 12, Bootstrap 5, MySQL</div>
-                    </div>
-                </div>
+                
             </div>
             <hr class="border-light border-opacity-25 my-3" />
             <div class="d-flex flex-column flex-sm-row justify-content-between small text-white-50 gap-1">
-                <span>&copy; 2026 Medika Hospital &middot; Abdul Rafi Hidayatullah</span>
-                <span>Universitas Pamulang</span>
+                <span>&copy; 2026 Medika Hospital &middot; </span>
+               
             </div>
         </div>
     </footer>
