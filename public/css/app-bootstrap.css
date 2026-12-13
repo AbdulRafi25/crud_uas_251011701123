@@ -1,0 +1,529 @@
+/* Medika Hospital — Tema Hitam, Putih, Hijau, Ungu di atas Bootstrap 5 */
+
+:root {
+    --mr-black: #0a0a0c;
+    --mr-surface: #141418;
+    --mr-surface-elevated: #1c1c22;
+    --mr-gray-dash: #343740;
+    --mr-gray-card: #24272f;
+    --mr-text: #f4f4f5;
+    --mr-muted: #a1a1aa;
+    --mr-border: #2c2c35;
+    --mr-border-strong: #3f3f46;
+    --mr-purple: #7c3aed;
+    --mr-purple-dark: #5b21b6;
+    --mr-purple-soft: rgba(124, 58, 237, 0.16);
+    --mr-green: #22c55e;
+    --mr-green-dark: #15803d;
+    --mr-green-soft: rgba(34, 197, 94, 0.14);
+}
+
+body {
+    background-color: var(--mr-black);
+    color: var(--mr-text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    -webkit-font-smoothing: antialiased;
+}
+
+.font-mono-code {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    letter-spacing: -0.02em;
+}
+
+/* Header & Footer Frontend: Gradasi Abu-abu ke Ungu */
+.mr-navbar {
+    background: linear-gradient(90deg, #2b2d33 0%, #444754 45%, #5b21b6 100%);
+    border-bottom: 2px solid var(--mr-green);
+}
+
+.mr-footer {
+    background: linear-gradient(90deg, #2b2d33 0%, #444754 45%, #5b21b6 100%);
+    color: #f4f4f5;
+    border-top: 2px solid var(--mr-green);
+}
+
+.mr-brand-dot {
+    width: 10px;
+    height: 10px;
+    background-color: var(--mr-green);
+    display: inline-block;
+    border-radius: 2px;
+}
+
+.mr-navbar .nav-link {
+    color: #e4e4e7;
+    font-size: 0.92rem;
+    font-weight: 500;
+    padding-bottom: 0.35rem;
+    border-bottom: 2px solid transparent;
+}
+
+.mr-navbar .nav-link:hover {
+    color: #ffffff;
+}
+
+.mr-navbar .nav-link.active {
+    color: #ffffff;
+    border-bottom-color: var(--mr-green);
+}
+
+/* Tombol kustom */
+.btn-mr-purple {
+    background-color: var(--mr-purple);
+    border-color: var(--mr-purple);
+    color: #ffffff;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.btn-mr-purple:hover,
+.btn-mr-purple:focus {
+    background-color: var(--mr-purple-dark);
+    border-color: var(--mr-purple-dark);
+    color: #ffffff;
+}
+
+.btn-mr-green {
+    background-color: var(--mr-green-dark);
+    border-color: var(--mr-green-dark);
+    color: #ffffff;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.btn-mr-green:hover,
+.btn-mr-green:focus {
+    background-color: #166534;
+    border-color: #166534;
+    color: #ffffff;
+}
+
+.btn-mr-black {
+    background-color: #ffffff;
+    border-color: #ffffff;
+    color: #0a0a0c;
+    border-radius: 4px;
+    font-weight: 600;
+}
+
+.btn-mr-black:hover,
+.btn-mr-black:focus {
+    background-color: #e4e4e7;
+    border-color: #e4e4e7;
+    color: #0a0a0c;
+}
+
+.btn-outline-mr-black {
+    color: #f4f4f5;
+    border-color: #52525b;
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.btn-outline-mr-black:hover,
+.btn-outline-mr-black:focus {
+    background-color: #27272a;
+    border-color: #ffffff;
+    color: #ffffff;
+}
+
+.btn-outline-mr-purple {
+    color: #c4b5fd;
+    border-color: var(--mr-purple);
+    border-radius: 4px;
+    font-weight: 500;
+}
+
+.btn-outline-mr-purple:hover,
+.btn-outline-mr-purple:focus {
+    background-color: var(--mr-purple);
+    border-color: var(--mr-purple);
+    color: #ffffff;
+}
+
+/* Permukaan & Panel Gelap */
+.mr-panel {
+    background-color: var(--mr-surface);
+    border: 1px solid var(--mr-border);
+    border-radius: 6px;
+    color: var(--mr-text);
+}
+
+.mr-panel-framed {
+    background-color: var(--mr-surface);
+    border: 1px solid var(--mr-border-strong);
+    border-radius: 4px;
+    color: var(--mr-text);
+}
+
+.mr-accent-purple {
+    border-top: 3px solid var(--mr-purple) !important;
+}
+
+.mr-accent-green {
+    border-top: 3px solid var(--mr-green) !important;
+}
+
+.mr-accent-black {
+    border-top: 3px solid #ffffff !important;
+}
+
+/* Tag & Label */
+.mr-id-tag {
+    display: inline-block;
+    padding: 0.2rem 0.5rem;
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: #ddd6fe;
+    background-color: var(--mr-purple-soft);
+    border: 1px solid rgba(124, 58, 237, 0.45);
+    border-radius: 3px;
+}
+
+.mr-doctor-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    font-size: 0.82rem;
+    font-weight: 600;
+    color: #4ade80;
+}
+
+.mr-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    font-size: 0.78rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #c4b5fd;
+}
+
+.mr-kicker::before {
+    content: "";
+    width: 18px;
+    height: 2px;
+    background-color: var(--mr-green);
+    display: inline-block;
+}
+
+/* Hero Publik (Background Hitam) */
+.mr-hero {
+    background-color: #101014;
+    border-bottom: 1px solid var(--mr-border);
+}
+
+.mr-hero-photo {
+    width: 100%;
+    max-height: 360px;
+    object-fit: cover;
+    border: 1px solid var(--mr-border-strong);
+    border-radius: 4px;
+    box-shadow: 8px 8px 0 var(--mr-purple-dark);
+}
+
+.mr-stat-strip {
+    border-top: 1px solid var(--mr-border);
+    border-bottom: 1px solid var(--mr-border);
+    background-color: var(--mr-surface);
+}
+
+.mr-stat-strip > div {
+    border-color: var(--mr-border) !important;
+}
+
+/* Kartu Pasien Publik */
+.mr-patient-card {
+    background-color: var(--mr-surface);
+    border: 1px solid var(--mr-border);
+    border-radius: 6px;
+    transition: border-color 0.15s ease;
+}
+
+.mr-patient-card:hover {
+    border-color: var(--mr-purple);
+}
+
+.patient-card-img {
+    height: 210px;
+    object-fit: cover;
+    object-position: center 20%;
+    border-bottom: 1px solid var(--mr-border);
+}
+
+.patient-detail-photo {
+    width: 220px;
+    height: 220px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 2px solid var(--mr-border-strong);
+    box-shadow: 6px 6px 0 var(--mr-green-dark);
+}
+
+/* Input & Select Gelap */
+.form-control,
+.form-select {
+    background-color: var(--mr-surface-elevated);
+    color: #ffffff;
+    border-radius: 4px;
+    border-color: var(--mr-border-strong);
+}
+
+.form-control::placeholder {
+    color: #71717a;
+}
+
+.form-control:focus,
+.form-select:focus {
+    background-color: #202028;
+    color: #ffffff;
+    border-color: var(--mr-purple);
+    box-shadow: 0 0 0 0.2rem rgba(124, 58, 237, 0.25);
+}
+
+.form-select option {
+    background-color: #18181b;
+    color: #ffffff;
+}
+
+.form-text {
+    color: var(--mr-muted);
+}
+
+.form-check-input {
+    background-color: var(--mr-surface-elevated);
+    border-color: var(--mr-border-strong);
+}
+
+.form-check-input:checked {
+    background-color: var(--mr-purple);
+    border-color: var(--mr-purple);
+}
+
+input[type="date"]::-webkit-calendar-picker-indicator {
+    filter: invert(1);
+}
+
+/* Backend Admin: Background Hitam */
+.admin-body {
+    min-height: 100vh;
+    background-color: var(--mr-black);
+    color: var(--mr-text);
+}
+
+/* Khusus Halaman Dashboard Admin: Background Abu-abu */
+.admin-body.admin-dashboard-gray,
+.admin-body.admin-dashboard-gray .admin-main-area {
+    background-color: var(--mr-gray-dash);
+}
+
+.admin-body.admin-dashboard-gray .mr-panel,
+.admin-body.admin-dashboard-gray .mr-quick-link {
+    background-color: var(--mr-gray-card);
+    border-color: #4b505c;
+}
+
+.admin-body.admin-dashboard-gray .admin-topbar,
+.admin-body.admin-dashboard-gray .admin-footer-bar {
+    background-color: #2a2d35;
+    border-color: #4b505c;
+}
+
+.admin-sidebar {
+    width: 256px;
+    min-height: 100vh;
+    background-color: #09090b;
+    color: #e4e4e7;
+    border-right: 1px solid var(--mr-border);
+    flex-shrink: 0;
+}
+
+.admin-sidebar .nav-link {
+    color: #a1a1aa;
+    border-radius: 4px;
+    border-left: 3px solid transparent;
+    padding: 0.55rem 0.85rem;
+    font-size: 0.9rem;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+}
+
+.admin-sidebar .nav-link:hover {
+    color: #ffffff;
+    background-color: #1c1c22;
+}
+
+.admin-sidebar .nav-link.active {
+    color: #ffffff;
+    background-color: #1c1c22;
+    border-left-color: #a78bfa;
+}
+
+.admin-sidebar .nav-link.active .fa-fw {
+    color: var(--mr-green);
+}
+
+.admin-sidebar-heading {
+    font-size: 0.7rem;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: #71717a;
+    font-weight: 700;
+}
+
+.sidebar-avatar {
+    width: 36px;
+    height: 36px;
+    border-radius: 4px;
+    background-color: var(--mr-purple-dark);
+    color: #ffffff;
+    font-weight: 700;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+}
+
+.admin-topbar {
+    background-color: #121216;
+    border-bottom: 1px solid var(--mr-border);
+}
+
+.admin-footer-bar {
+    background-color: #121216;
+    border-top: 1px solid var(--mr-border);
+    color: var(--mr-muted);
+}
+
+.patient-thumb {
+    width: 44px;
+    height: 44px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid var(--mr-border-strong);
+}
+
+.patient-thumb-lg {
+    width: 84px;
+    height: 84px;
+    object-fit: cover;
+    border-radius: 4px;
+    border: 1px solid var(--mr-border-strong);
+}
+
+/* Bar aksi cepat admin */
+.mr-quick-link {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 1rem 1.15rem;
+    background-color: var(--mr-surface);
+    border: 1px solid var(--mr-border);
+    border-radius: 4px;
+    text-decoration: none;
+    color: var(--mr-text);
+    transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.mr-quick-link:hover {
+    border-color: #a78bfa;
+    background-color: #202028;
+    color: #ffffff;
+}
+
+/* Halaman Login Admin */
+.login-page {
+    min-height: 100vh;
+    background-color: var(--mr-black);
+}
+
+.mr-login-box {
+    background-color: var(--mr-surface);
+    border: 1px solid var(--mr-border-strong);
+    border-top: 4px solid var(--mr-purple);
+    border-radius: 4px;
+    box-shadow: 8px 8px 0 var(--mr-purple-dark);
+}
+
+/* Tabel Gelap & DataTables */
+.table {
+    --bs-table-color: #f4f4f5;
+    --bs-table-bg: transparent;
+    --bs-table-border-color: #2c2c35;
+    --bs-table-striped-color: #f4f4f5;
+    --bs-table-striped-bg: rgba(255, 255, 255, 0.03);
+    --bs-table-hover-color: #ffffff;
+    --bs-table-hover-bg: rgba(124, 58, 237, 0.12);
+}
+
+.table > thead.mr-thead th {
+    background-color: #09090b;
+    color: #ffffff;
+    font-size: 0.78rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    font-weight: 600;
+    border-bottom: 2px solid var(--mr-purple);
+}
+
+.table th.mr-th-label {
+    background-color: #1c1c22;
+    color: #d4d4d8;
+}
+
+.mr-border-subtle {
+    border-color: var(--mr-border) !important;
+}
+
+/* Modal & Breadcrumb Gelap */
+.modal-content.mr-modal {
+    background-color: var(--mr-surface);
+    color: var(--mr-text);
+    border: 1px solid var(--mr-border-strong);
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+    color: #71717a;
+}
+
+div.dt-container {
+    color: var(--mr-text);
+}
+
+div.dt-container .dt-search input,
+div.dt-container .dt-length select {
+    border: 1px solid var(--mr-border-strong);
+    border-radius: 4px;
+    padding: 0.3rem 0.6rem;
+    font-size: 0.875rem;
+    background-color: var(--mr-surface-elevated);
+    color: #ffffff;
+}
+
+div.dt-container .dt-search input:focus,
+div.dt-container .dt-length select:focus {
+    outline: none;
+    border-color: var(--mr-purple);
+    box-shadow: 0 0 0 0.15rem rgba(124, 58, 237, 0.25);
+}
+
+div.dt-container .dt-paging .dt-paging-button {
+    color: #e4e4e7 !important;
+}
+
+div.dt-container .dt-paging .dt-paging-button.current {
+    background: var(--mr-purple) !important;
+    border-color: var(--mr-purple) !important;
+    color: #ffffff !important;
+    border-radius: 4px;
+}
+
+div.dt-container .dt-paging .dt-paging-button:hover:not(.disabled):not(.current) {
+    background: #27272a !important;
+    border-color: #3f3f46 !important;
+    color: #ffffff !important;
+}

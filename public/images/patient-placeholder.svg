@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-labelledby="title desc">
+  <title id="title">Ilustrasi pasien sintetis</title>
+  <desc id="desc">Siluet generik berwarna teal muda, bukan foto orang.</desc>
+  <rect width="128" height="128" rx="64" fill="#e7f5f2"/>
+  <circle cx="64" cy="45" r="22" fill="#9ecfc5"/>
+  <path d="M22 116c3-27 19-42 42-42s39 15 42 42" fill="#9ecfc5"/>
+  <circle cx="104" cy="24" r="9" fill="#fff" stroke="#cde9e3" stroke-width="2"/>
+  <path d="M101 24h6M104 21v6" stroke="#0f766e" stroke-width="2" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,95 @@
+/* Penyesuaian kecil di atas template Solid State untuk konten MediReka */
+
+/* Kartu data pasien */
+.features article .image img {
+    height: 240px;
+    object-fit: cover;
+    object-position: center 20%;
+}
+
+.features article {
+    display: flex;
+    flex-direction: column;
+}
+
+.features article .special {
+    margin-top: auto;
+    margin-bottom: 1.5em;
+}
+
+.features article .meta {
+    font-size: 0.8em;
+    opacity: 0.85;
+    margin-bottom: 0.75em;
+}
+
+.features article .meta .icon {
+    display: inline-block;
+    margin-right: 1.25em;
+}
+
+.features article .meta .icon:before {
+    margin-right: 0.35em;
+}
+
+/* Ringkasan statistik */
+.stats {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5em 2.5em;
+    margin: 0 0 2em 0;
+}
+
+.stats .stat strong {
+    display: block;
+    font-family: Raleway, Helvetica, sans-serif;
+    font-size: 2em;
+    line-height: 1.1;
+}
+
+.stats .stat span {
+    font-size: 0.8em;
+    opacity: 0.85;
+}
+
+/* Form pencarian */
+.search-form {
+    margin-bottom: 1.5em;
+}
+
+.result-info,
+.empty-info {
+    margin-bottom: 1.5em;
+}
+
+/* Pesan status */
+.flash-message {
+    padding: 0.85em 1.25em;
+    border-radius: 5px;
+    background-color: rgba(255, 255, 255, 0.15);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+/* Daftar info di bagian tentang */
+.alt-list {
+    list-style: none;
+    padding-left: 0;
+}
+
+.alt-list li {
+    padding-left: 0;
+    margin-bottom: 0.4em;
+}
+
+/* Tabel detail */
+.spotlight .content .table-wrapper table th {
+    white-space: nowrap;
+    width: 1%;
+}
+
+/* Gambar spotlight dijaga persegi agar tampil bulat seperti desain Solid State */
+.spotlight .image img {
+    width: 100%;
+    aspect-ratio: 1 / 1;
+    object-fit: cover;
+}

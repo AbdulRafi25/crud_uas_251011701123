@@ -1,0 +1,6 @@
+scaling:
+  mode: single_concurrency
+capabilities:
+  instaboot:
+    requests:
+      - path: /
